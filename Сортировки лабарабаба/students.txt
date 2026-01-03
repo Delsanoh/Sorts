@@ -1,0 +1,5 @@
+2,101,Ivanov,Ivan,Ivanovich,5,4,3
+3,202,Petrov,Petr,Petrovich,4,4,5
+1,103,Sidorov,Aleksey,Alekseevich,3,4,5
+4,204,Smirnov,Dmitriy,Dmitrievich,5,5,5
+2,105,Kuznetsov,Sergey,Sergeevich,4,3,4

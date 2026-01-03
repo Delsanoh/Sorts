@@ -9,6 +9,9 @@
 #include <random>
 #include <chrono>
 
+
+
+
 // Вспомогательная функция для вывода
 template<typename T>
 void printStep(const std::vector<T>& arr, const std::string& message = "") {
@@ -230,7 +233,7 @@ void mergeSort(std::vector<T>& arr, bool verbose = false) {
 }
 
 // 8. Сортировка подсчётом (только для int)
-void countingSort(std::vector<int>& arr, bool verbose = false) {
+inline void countingSort(std::vector<int>& arr, bool verbose = false) {
     if (verbose) {
         std::cout << "\n=== СОРТИРОВКА ПОДСЧЁТОМ ===" << std::endl;
         printStep(arr, "Начальный массив");
@@ -350,5 +353,7 @@ inline std::vector<std::string> generateRandomStrings(int count, int minLen = 3,
     }
     return result;
 }
+
+
 
 #endif // SORTING_H

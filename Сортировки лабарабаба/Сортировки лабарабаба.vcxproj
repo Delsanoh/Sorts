@@ -102,6 +102,7 @@
       <SDLCheck>true</SDLCheck>
       <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
     </ClCompile>
     <Link>
       <SubSystem>Console</SubSystem>
@@ -131,6 +132,13 @@
     <ClCompile Include="interface.cpp" />
     <ClCompile Include="Source.cpp" />
     <ClCompile Include="student.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="chars.txt" />
+    <Text Include="doubles.txt" />
+    <Text Include="ints.txt" />
+    <Text Include="strings.txt" />
+    <Text Include="students.txt" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

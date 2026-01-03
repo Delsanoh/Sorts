@@ -36,4 +36,21 @@
       <Filter>Исходные файлы</Filter>
     </ClCompile>
   </ItemGroup>
+  <ItemGroup>
+    <Text Include="ints.txt">
+      <Filter>Файлы ресурсов</Filter>
+    </Text>
+    <Text Include="doubles.txt">
+      <Filter>Файлы ресурсов</Filter>
+    </Text>
+    <Text Include="strings.txt">
+      <Filter>Файлы ресурсов</Filter>
+    </Text>
+    <Text Include="chars.txt">
+      <Filter>Файлы ресурсов</Filter>
+    </Text>
+    <Text Include="students.txt">
+      <Filter>Файлы ресурсов</Filter>
+    </Text>
+  </ItemGroup>
 </Project>
